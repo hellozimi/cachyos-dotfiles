@@ -11,6 +11,13 @@
         default-window-height { fixed 920; }
     }
 
+    // World of Warcraft (via Battle.net/GE-Proton): exclusive fullscreen can't
+    // mode-switch on Wayland — run borderless windowed and let niri fullscreen it.
+    window-rule {
+        match title="World of Warcraft"
+        open-fullscreen true
+    }
+
     layer-rule {
         match namespace="^noctalia-wallpaper*"
         place-within-backdrop true
